@@ -1,18 +1,18 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Retail Demand Forecast</title><style>
 *{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#f1f5f9;color:#0f172a;margin:0}main{max-width:1200px;margin:auto;padding:24px}header{background:#142d4e;color:white;border-radius:14px;padding:24px}h1{margin:0;font-size:clamp(24px,4vw,38px)}h2{margin:0}small,.muted,.legend{color:#64748b;font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin:20px 0}section{background:white;border:1px solid #dbe3ed;border-radius:12px;padding:20px;min-width:0}.lead{font-weight:700;color:#0f766e}svg{width:100%;height:auto}table{border-collapse:collapse;width:100%;margin-top:10px}td,th{padding:7px;text-align:left;border-bottom:1px solid #e2e8f0}summary{cursor:pointer}footer{color:#475569;font-size:14px}.pill{display:inline-block;background:#c7e8df;color:#0f513f;padding:5px 10px;border-radius:12px;font-weight:bold;font-size:12px}</style>
-<main><header><span class="pill">SYNTHETIC DEMO DATA</span><h1>Retail Demand Forecast</h1><p>7-day planning · 4 products · 2,924 clean rows</p></header>
-<p>Data checks removed 2 invalid and 8 duplicate rows. Forecast accuracy is evaluated using a chronological rolling backtest. MAE = average absolute error in units.</p>
-<div class="grid"><section><h2>Rice 5 kg <small>P001</small></h2>
-<p class="lead">509 units next 7 days · 560 target units incl. 10% buffer</p>
-<p class="muted">Selected: Linear regression | Model MAE: 5.473 | Baseline MAE: 8.286</p>
+<main><header><span class="pill">EDUCATIONAL DEMO</span><h1>Retail Demand Forecast</h1><p>7-day planning · 4 products · 7,652 clean rows</p></header>
+<p>Data checks removed 0 invalid and 0 duplicate rows. Forecast accuracy is evaluated using a chronological rolling backtest. MAE = average absolute error in units.</p>
+<div class="grid"><section><h2>FOODS_1_001_CA_1 <small>FOODS_1_001_CA_1_validation</small></h2>
+<p class="lead">7 units next 7 days · 8 target units incl. 10% buffer</p>
+<p class="muted">Selected: Linear regression | Final test model MAE: 1.003 | Final test baseline MAE: 1.214</p>
 <svg viewBox="0 0 620 180" role="img" aria-label="Historical and forecast demand">
 <line x1="20" y1="150" x2="600" y2="150" stroke="#cbd5e1"/>
 <line x1="480.5882352941176" y1="12" x2="480.5882352941176" y2="150" stroke="#94a3b8" stroke-dasharray="4 4"/>
-<polyline points="20.0,53.3 37.1,62.9 54.1,33.9 71.2,43.6 88.2,49.1 105.3,36.7 122.4,42.2 139.4,47.7 156.5,46.4 173.5,43.6 190.6,47.7 207.6,65.7 224.7,54.7 241.8,42.2 258.8,64.3 275.9,51.9 292.9,51.9 310.0,51.9 327.1,47.7 344.1,62.9 361.2,62.9 378.2,36.7 395.3,54.7 412.4,39.5 429.4,40.8 446.5,50.5 463.5,61.6 480.6,54.7" fill="none" stroke="#2563eb" stroke-width="2.7"/>
-<polyline points="480.6,54.7 497.6,54.7 514.7,54.7 531.8,39.5 548.8,38.1 565.9,53.3 582.9,53.3 600.0,53.3" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="20" y="174" fill="#64748b" font-size="12">2025-12-04</text>
-<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2026-01-07</text>
+<polyline points="20.0,92.0 37.1,121.0 54.1,121.0 71.2,150.0 88.2,33.9 105.3,150.0 122.4,150.0 139.4,33.9 156.5,121.0 173.5,62.9 190.6,150.0 207.6,121.0 224.7,150.0 241.8,92.0 258.8,92.0 275.9,150.0 292.9,121.0 310.0,121.0 327.1,150.0 344.1,92.0 361.2,150.0 378.2,33.9 395.3,121.0 412.4,121.0 429.4,150.0 446.5,121.0 463.5,121.0 480.6,150.0" fill="none" stroke="#2563eb" stroke-width="2.7"/>
+<polyline points="480.6,150.0 497.6,121.0 514.7,121.0 531.8,121.0 548.8,121.0 565.9,121.0 582.9,121.0 600.0,121.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="20" y="174" fill="#64748b" font-size="12">2016-03-28</text>
+<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2016-05-01</text>
 </svg><p class="legend">Blue: actual daily sales · Teal dashed: future forecast</p>
 <details><summary>See daily forecasts</summary><table class="dataframe">
   <thead>
@@ -23,44 +23,44 @@
   </thead>
   <tbody>
     <tr>
-      <td>2026-01-01</td>
-      <td>69</td>
+      <td>2016-04-25</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-02</td>
-      <td>69</td>
+      <td>2016-04-26</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-03</td>
-      <td>80</td>
+      <td>2016-04-27</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-04</td>
-      <td>81</td>
+      <td>2016-04-28</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-05</td>
-      <td>70</td>
+      <td>2016-04-29</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-06</td>
-      <td>70</td>
+      <td>2016-04-30</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-07</td>
-      <td>70</td>
+      <td>2016-05-01</td>
+      <td>1</td>
     </tr>
   </tbody>
-</table></details></section><section><h2>Cooking oil 1 L <small>P002</small></h2>
-<p class="lead">396 units next 7 days · 436 target units incl. 10% buffer</p>
-<p class="muted">Selected: Linear regression | Model MAE: 4.39 | Baseline MAE: 4.893</p>
+</table></details></section><section><h2>FOODS_3_001_CA_1 <small>FOODS_3_001_CA_1_validation</small></h2>
+<p class="lead">0 units next 7 days · 0 target units incl. 10% buffer</p>
+<p class="muted">Selected: Linear regression | Final test model MAE: 0.599 | Final test baseline MAE: 0.679</p>
 <svg viewBox="0 0 620 180" role="img" aria-label="Historical and forecast demand">
 <line x1="20" y1="150" x2="600" y2="150" stroke="#cbd5e1"/>
 <line x1="480.5882352941176" y1="12" x2="480.5882352941176" y2="150" stroke="#94a3b8" stroke-dasharray="4 4"/>
-<polyline points="20.0,49.8 37.1,70.9 54.1,33.9 71.2,42.7 88.2,60.3 105.3,65.6 122.4,60.3 139.4,51.5 156.5,63.8 173.5,44.5 190.6,46.2 207.6,49.8 224.7,65.6 241.8,53.3 258.8,69.1 275.9,76.1 292.9,41.0 310.0,33.9 327.1,48.0 344.1,49.8 361.2,55.0 378.2,79.7 395.3,53.3 412.4,48.0 429.4,41.0 446.5,41.0 463.5,48.0 480.6,65.6" fill="none" stroke="#2563eb" stroke-width="2.7"/>
-<polyline points="480.6,65.6 497.6,56.8 514.7,56.8 531.8,35.7 548.8,35.7 565.9,56.8 582.9,56.8 600.0,55.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="20" y="174" fill="#64748b" font-size="12">2025-12-04</text>
-<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2026-01-07</text>
+<polyline points="20.0,150.0 37.1,150.0 54.1,150.0 71.2,111.3 88.2,150.0 105.3,150.0 122.4,111.3 139.4,150.0 156.5,111.3 173.5,150.0 190.6,150.0 207.6,72.6 224.7,150.0 241.8,33.9 258.8,111.3 275.9,150.0 292.9,150.0 310.0,150.0 327.1,150.0 344.1,150.0 361.2,111.3 378.2,72.6 395.3,150.0 412.4,150.0 429.4,111.3 446.5,150.0 463.5,150.0 480.6,111.3" fill="none" stroke="#2563eb" stroke-width="2.7"/>
+<polyline points="480.6,111.3 497.6,150.0 514.7,150.0 531.8,150.0 548.8,150.0 565.9,150.0 582.9,150.0 600.0,150.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="20" y="174" fill="#64748b" font-size="12">2016-03-28</text>
+<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2016-05-01</text>
 </svg><p class="legend">Blue: actual daily sales · Teal dashed: future forecast</p>
 <details><summary>See daily forecasts</summary><table class="dataframe">
   <thead>
@@ -71,44 +71,44 @@
   </thead>
   <tbody>
     <tr>
-      <td>2026-01-01</td>
-      <td>53</td>
+      <td>2016-04-25</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-02</td>
-      <td>53</td>
+      <td>2016-04-26</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-03</td>
-      <td>65</td>
+      <td>2016-04-27</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-04</td>
-      <td>65</td>
+      <td>2016-04-28</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-05</td>
-      <td>53</td>
+      <td>2016-04-29</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-06</td>
-      <td>53</td>
+      <td>2016-04-30</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-07</td>
-      <td>54</td>
+      <td>2016-05-01</td>
+      <td>0</td>
     </tr>
   </tbody>
-</table></details></section><section><h2>Detergent 1 kg <small>P003</small></h2>
-<p class="lead">335 units next 7 days · 369 target units incl. 10% buffer</p>
-<p class="muted">Selected: Linear regression | Model MAE: 3.708 | Baseline MAE: 5.821</p>
+</table></details></section><section><h2>HOBBIES_1_001_CA_1 <small>HOBBIES_1_001_CA_1_validation</small></h2>
+<p class="lead">7 units next 7 days · 8 target units incl. 10% buffer</p>
+<p class="muted">Selected: Linear regression | Final test model MAE: 0.865 | Final test baseline MAE: 1.429</p>
 <svg viewBox="0 0 620 180" role="img" aria-label="Historical and forecast demand">
 <line x1="20" y1="150" x2="600" y2="150" stroke="#cbd5e1"/>
 <line x1="480.5882352941176" y1="12" x2="480.5882352941176" y2="150" stroke="#94a3b8" stroke-dasharray="4 4"/>
-<polyline points="20.0,78.1 37.1,74.5 54.1,57.9 71.2,39.5 88.2,65.2 105.3,87.4 122.4,87.4 139.4,76.3 156.5,67.1 173.5,43.1 190.6,37.6 207.6,68.9 224.7,78.1 241.8,67.1 258.8,78.1 275.9,76.3 292.9,59.7 310.0,54.2 327.1,74.5 344.1,72.6 361.2,56.0 378.2,67.1 395.3,65.2 412.4,45.0 429.4,33.9 446.5,74.5 463.5,61.6 480.6,74.5" fill="none" stroke="#2563eb" stroke-width="2.7"/>
-<polyline points="480.6,74.5 497.6,68.9 514.7,68.9 531.8,46.8 548.8,46.8 565.9,67.1 582.9,67.1 600.0,67.1" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="20" y="174" fill="#64748b" font-size="12">2025-12-04</text>
-<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2026-01-07</text>
+<polyline points="20.0,121.0 37.1,150.0 54.1,150.0 71.2,150.0 88.2,150.0 105.3,150.0 122.4,121.0 139.4,150.0 156.5,33.9 173.5,92.0 190.6,62.9 207.6,150.0 224.7,121.0 241.8,92.0 258.8,150.0 275.9,150.0 292.9,150.0 310.0,121.0 327.1,121.0 344.1,62.9 361.2,150.0 378.2,121.0 395.3,121.0 412.4,121.0 429.4,62.9 446.5,150.0 463.5,121.0 480.6,121.0" fill="none" stroke="#2563eb" stroke-width="2.7"/>
+<polyline points="480.6,121.0 497.6,121.0 514.7,121.0 531.8,121.0 548.8,121.0 565.9,121.0 582.9,121.0 600.0,121.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="20" y="174" fill="#64748b" font-size="12">2016-03-28</text>
+<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2016-05-01</text>
 </svg><p class="legend">Blue: actual daily sales · Teal dashed: future forecast</p>
 <details><summary>See daily forecasts</summary><table class="dataframe">
   <thead>
@@ -119,44 +119,44 @@
   </thead>
   <tbody>
     <tr>
-      <td>2026-01-01</td>
-      <td>44</td>
+      <td>2016-04-25</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-02</td>
-      <td>44</td>
+      <td>2016-04-26</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-03</td>
-      <td>56</td>
+      <td>2016-04-27</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-04</td>
-      <td>56</td>
+      <td>2016-04-28</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-05</td>
-      <td>45</td>
+      <td>2016-04-29</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-06</td>
-      <td>45</td>
+      <td>2016-04-30</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-07</td>
-      <td>45</td>
+      <td>2016-05-01</td>
+      <td>1</td>
     </tr>
   </tbody>
-</table></details></section><section><h2>Tea 250 g <small>P004</small></h2>
-<p class="lead">277 units next 7 days · 305 target units incl. 10% buffer</p>
-<p class="muted">Selected: Linear regression | Model MAE: 3.466 | Baseline MAE: 4.893</p>
+</table></details></section><section><h2>HOUSEHOLD_1_001_CA_1 <small>HOUSEHOLD_1_001_CA_1_validation</small></h2>
+<p class="lead">3 units next 7 days · 4 target units incl. 10% buffer</p>
+<p class="muted">Selected: Last-week baseline | Final test model MAE: 0.512 | Final test baseline MAE: 0.393</p>
 <svg viewBox="0 0 620 180" role="img" aria-label="Historical and forecast demand">
 <line x1="20" y1="150" x2="600" y2="150" stroke="#cbd5e1"/>
 <line x1="480.5882352941176" y1="12" x2="480.5882352941176" y2="150" stroke="#94a3b8" stroke-dasharray="4 4"/>
-<polyline points="20.0,70.3 37.1,59.0 54.1,45.3 71.2,40.8 88.2,65.8 105.3,74.9 122.4,81.7 139.4,49.9 156.5,77.2 173.5,54.4 190.6,47.6 207.6,70.3 224.7,68.1 241.8,74.9 258.8,65.8 275.9,54.4 292.9,47.6 310.0,43.0 327.1,56.7 344.1,79.4 361.2,81.7 378.2,77.2 395.3,70.3 412.4,33.9 429.4,56.7 446.5,74.9 463.5,79.4 480.6,84.0" fill="none" stroke="#2563eb" stroke-width="2.7"/>
-<polyline points="480.6,84.0 497.6,68.1 514.7,68.1 531.8,40.8 548.8,40.8 565.9,68.1 582.9,68.1 600.0,65.8" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="20" y="174" fill="#64748b" font-size="12">2025-12-04</text>
-<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2026-01-07</text>
+<polyline points="20.0,150.0 37.1,150.0 54.1,150.0 71.2,92.0 88.2,150.0 105.3,33.9 122.4,150.0 139.4,150.0 156.5,150.0 173.5,150.0 190.6,150.0 207.6,92.0 224.7,150.0 241.8,150.0 258.8,150.0 275.9,150.0 292.9,150.0 310.0,150.0 327.1,92.0 344.1,150.0 361.2,92.0 378.2,92.0 395.3,92.0 412.4,150.0 429.4,150.0 446.5,150.0 463.5,150.0 480.6,92.0" fill="none" stroke="#2563eb" stroke-width="2.7"/>
+<polyline points="480.6,92.0 497.6,92.0 514.7,92.0 531.8,150.0 548.8,150.0 565.9,150.0 582.9,150.0 600.0,92.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="20" y="174" fill="#64748b" font-size="12">2016-03-28</text>
+<text x="600" y="174" text-anchor="end" fill="#64748b" font-size="12">2016-05-01</text>
 </svg><p class="legend">Blue: actual daily sales · Teal dashed: future forecast</p>
 <details><summary>See daily forecasts</summary><table class="dataframe">
   <thead>
@@ -167,32 +167,32 @@
   </thead>
   <tbody>
     <tr>
-      <td>2026-01-01</td>
-      <td>36</td>
+      <td>2016-04-25</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-02</td>
-      <td>36</td>
+      <td>2016-04-26</td>
+      <td>1</td>
     </tr>
     <tr>
-      <td>2026-01-03</td>
-      <td>48</td>
+      <td>2016-04-27</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-04</td>
-      <td>48</td>
+      <td>2016-04-28</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-05</td>
-      <td>36</td>
+      <td>2016-04-29</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-06</td>
-      <td>36</td>
+      <td>2016-04-30</td>
+      <td>0</td>
     </tr>
     <tr>
-      <td>2026-01-07</td>
-      <td>37</td>
+      <td>2016-05-01</td>
+      <td>1</td>
     </tr>
   </tbody>
-</table></details></section></div><footer>Educational demonstration, not real retail data. Target units are illustrative only; actual replenishment must subtract available stock and account for lead times.</footer></main></html>
+</table></details></section></div><footer>Educational demonstration, not a live feed. Target units are illustrative only; actual replenishment must subtract available stock and account for lead times.</footer></main></html>

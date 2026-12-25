@@ -1,30 +1,54 @@
 {
-  "P001": {
-    "name": "Rice 5 kg",
-    "model_mae": 5.473,
-    "baseline_mae": 8.286,
-    "model_rmse": 6.745,
-    "test_days": 28
+  "FOODS_1_001_CA_1_validation": {
+    "name": "FOODS_1_001_CA_1",
+    "model_mae": 1.003,
+    "baseline_mae": 1.214,
+    "model_rmse": 1.364,
+    "test_days": 28,
+    "validation": {
+      "model_mae": 0.73,
+      "baseline_mae": 1.036,
+      "model_rmse": 0.88,
+      "test_days": 28
+    }
   },
-  "P002": {
-    "name": "Cooking oil 1 L",
-    "model_mae": 4.39,
-    "baseline_mae": 4.893,
-    "model_rmse": 5.222,
-    "test_days": 28
+  "FOODS_3_001_CA_1_validation": {
+    "name": "FOODS_3_001_CA_1",
+    "model_mae": 0.599,
+    "baseline_mae": 0.679,
+    "model_rmse": 0.831,
+    "test_days": 28,
+    "validation": {
+      "model_mae": 0.621,
+      "baseline_mae": 0.786,
+      "model_rmse": 0.786,
+      "test_days": 28
+    }
   },
-  "P003": {
-    "name": "Detergent 1 kg",
-    "model_mae": 3.708,
-    "baseline_mae": 5.821,
-    "model_rmse": 4.334,
-    "test_days": 28
+  "HOBBIES_1_001_CA_1_validation": {
+    "name": "HOBBIES_1_001_CA_1",
+    "model_mae": 0.865,
+    "baseline_mae": 1.429,
+    "model_rmse": 1.16,
+    "test_days": 28,
+    "validation": {
+      "model_mae": 0.724,
+      "baseline_mae": 1.143,
+      "model_rmse": 0.965,
+      "test_days": 28
+    }
   },
-  "P004": {
-    "name": "Tea 250 g",
-    "model_mae": 3.466,
-    "baseline_mae": 4.893,
-    "model_rmse": 4.244,
-    "test_days": 28
+  "HOUSEHOLD_1_001_CA_1_validation": {
+    "name": "HOUSEHOLD_1_001_CA_1",
+    "model_mae": 0.512,
+    "baseline_mae": 0.393,
+    "model_rmse": 0.543,
+    "test_days": 28,
+    "validation": {
+      "model_mae": 0.603,
+      "baseline_mae": 0.571,
+      "model_rmse": 0.713,
+      "test_days": 28
+    }
   }
 }

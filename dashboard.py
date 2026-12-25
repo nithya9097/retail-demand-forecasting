@@ -40,15 +40,15 @@ def build_dashboard():
         table = group[["date", "predicted_units"]].to_html(index=False, border=0)
         cards.append(f'''<section><h2>{html.escape(m["name"])} <small>{pid}</small></h2>
 <p class="lead">{predicted} units next 7 days · {plan} target units incl. 10% buffer</p>
-<p class="muted">Selected: {html.escape(group.method.iloc[0])} | Model MAE: {m["model_mae"]} | Baseline MAE: {m["baseline_mae"]}</p>
+<p class="muted">Selected: {html.escape(group.method.iloc[0])} | Final test model MAE: {m["model_mae"]} | Final test baseline MAE: {m["baseline_mae"]}</p>
 {make_chart(history,group)}<p class="legend">Blue: actual daily sales · Teal dashed: future forecast</p>
 <details><summary>See daily forecasts</summary>{table}</details></section>''')
     page = f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Retail Demand Forecast</title><style>
 *{{box-sizing:border-box}}body{{font-family:system-ui,sans-serif;background:#f1f5f9;color:#0f172a;margin:0}}main{{max-width:1200px;margin:auto;padding:24px}}header{{background:#142d4e;color:white;border-radius:14px;padding:24px}}h1{{margin:0;font-size:clamp(24px,4vw,38px)}}h2{{margin:0}}small,.muted,.legend{{color:#64748b;font-size:13px}}.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin:20px 0}}section{{background:white;border:1px solid #dbe3ed;border-radius:12px;padding:20px;min-width:0}}.lead{{font-weight:700;color:#0f766e}}svg{{width:100%;height:auto}}table{{border-collapse:collapse;width:100%;margin-top:10px}}td,th{{padding:7px;text-align:left;border-bottom:1px solid #e2e8f0}}summary{{cursor:pointer}}footer{{color:#475569;font-size:14px}}.pill{{display:inline-block;background:#c7e8df;color:#0f513f;padding:5px 10px;border-radius:12px;font-weight:bold;font-size:12px}}</style>
-<main><header><span class="pill">SYNTHETIC DEMO DATA</span><h1>Retail Demand Forecast</h1><p>7-day planning · {quality["products"]} products · {quality["clean_rows"]:,} clean rows</p></header>
+<main><header><span class="pill">EDUCATIONAL DEMO</span><h1>Retail Demand Forecast</h1><p>7-day planning · {quality["products"]} products · {quality["clean_rows"]:,} clean rows</p></header>
 <p>Data checks removed {quality["invalid_rows"]} invalid and {quality["duplicate_rows"]} duplicate rows. Forecast accuracy is evaluated using a chronological rolling backtest. MAE = average absolute error in units.</p>
-<div class="grid">{''.join(cards)}</div><footer>Educational demonstration, not real retail data. Target units are illustrative only; actual replenishment must subtract available stock and account for lead times.</footer></main></html>'''
+<div class="grid">{''.join(cards)}</div><footer>Educational demonstration, not a live feed. Target units are illustrative only; actual replenishment must subtract available stock and account for lead times.</footer></main></html>'''
     (OUT / "dashboard.html").write_text(page, encoding="utf-8")
     print("Dashboard saved to outputs/dashboard.html")
 

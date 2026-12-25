@@ -1,7 +1,7 @@
 {
-  "raw_rows": 2934,
-  "invalid_rows": 2,
-  "duplicate_rows": 8,
-  "clean_rows": 2924,
+  "raw_rows": 7652,
+  "invalid_rows": 0,
+  "duplicate_rows": 0,
+  "clean_rows": 7652,
   "products": 4
 }

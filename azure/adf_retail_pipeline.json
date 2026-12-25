@@ -1,0 +1,160 @@
+{
+    "name": "RetailDaily",
+    "properties": {
+        "concurrency": 1,
+        "parameters": {
+            "container": {
+                "type": "String"
+            },
+            "storage_account": {
+                "type": "String"
+            },
+            "incoming_folder": {
+                "type": "String"
+            },
+            "raw_folder": {
+                "type": "String"
+            },
+            "file_name": {
+                "type": "String"
+            },
+            "batch_id": {
+                "type": "String"
+            },
+            "delta_base": {
+                "type": "String"
+            },
+            "repo_root": {
+                "type": "String"
+            }
+        },
+        "activities": [
+            {
+                "name": "CopyRaw",
+                "type": "Copy",
+                "dependsOn": [],
+                "typeProperties": {
+                    "source": {
+                        "type": "BinarySource",
+                        "storeSettings": {
+                            "type": "AzureBlobFSReadSettings",
+                            "recursive": false
+                        },
+                        "formatSettings": {
+                            "type": "BinaryReadSettings"
+                        }
+                    },
+                    "sink": {
+                        "type": "BinarySink",
+                        "storeSettings": {
+                            "type": "AzureBlobFSWriteSettings"
+                        }
+                    },
+                    "enableStaging": false
+                },
+                "inputs": [
+                    {
+                        "referenceName": "RetailBinary",
+                        "type": "DatasetReference",
+                        "parameters": {
+                            "container": {
+                                "value": "@pipeline().parameters.container",
+                                "type": "Expression"
+                            },
+                            "folder": {
+                                "value": "@pipeline().parameters.incoming_folder",
+                                "type": "Expression"
+                            },
+                            "file": {
+                                "value": "@pipeline().parameters.file_name",
+                                "type": "Expression"
+                            }
+                        }
+                    }
+                ],
+                "outputs": [
+                    {
+                        "referenceName": "RetailBinary",
+                        "type": "DatasetReference",
+                        "parameters": {
+                            "container": {
+                                "value": "@pipeline().parameters.container",
+                                "type": "Expression"
+                            },
+                            "folder": {
+                                "value": "@pipeline().parameters.raw_folder",
+                                "type": "Expression"
+                            },
+                            "file": {
+                                "value": "@pipeline().parameters.file_name",
+                                "type": "Expression"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "Ingest",
+                "type": "DatabricksNotebook",
+                "dependsOn": [
+                    {
+                        "activity": "CopyRaw",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "linkedServiceName": {
+                    "referenceName": "RetailDatabricks",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "notebookPath": "/Shared/retail/databricks_incremental",
+                    "baseParameters": {
+                        "raw_csv": {
+                            "value": "@concat('abfss://',pipeline().parameters.container,'@',pipeline().parameters.storage_account,'.dfs.core.windows.net/',pipeline().parameters.raw_folder,'/',pipeline().parameters.file_name)",
+                            "type": "Expression"
+                        },
+                        "delta_base": {
+                            "value": "@pipeline().parameters.delta_base",
+                            "type": "Expression"
+                        },
+                        "batch_id": {
+                            "value": "@pipeline().parameters.batch_id",
+                            "type": "Expression"
+                        }
+                    }
+                }
+            },
+            {
+                "name": "Forecast",
+                "type": "DatabricksNotebook",
+                "dependsOn": [
+                    {
+                        "activity": "Ingest",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "linkedServiceName": {
+                    "referenceName": "RetailDatabricks",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "notebookPath": "/Shared/retail/databricks_forecast",
+                    "baseParameters": {
+                        "delta_base": {
+                            "value": "@pipeline().parameters.delta_base",
+                            "type": "Expression"
+                        },
+                        "repo_root": {
+                            "value": "@pipeline().parameters.repo_root",
+                            "type": "Expression"
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

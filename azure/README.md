@@ -1,4 +1,5 @@
 # Optional Azure upgrade
+For the incremental ADF and Databricks starter and Power BI handoff, see RUNBOOK.md. The older medallion notebook is an overwrite example.
 
 This folder is a learning guide and starter code, not a deployed or tested Azure service. The main project has already been tested locally. Use the local version first.
 

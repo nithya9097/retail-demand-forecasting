@@ -75,12 +75,12 @@ def run_forecast():
         if len(series) < 90:
             raise ValueError(f"Need at least 90 days for {product_id}.")
         name = group["product_name"].iloc[-1]
+        validation, _ = evaluate(series.iloc[:-HOLDOUT])
+        use_model = validation["model_mae"] <= validation["baseline_mae"]
         metrics, comparison = evaluate(series)
         comparison["product_id"] = product_id
         evaluations.append(comparison)
-        scores[product_id] = {"name": name, **metrics}
-        # Prefer the simpler baseline if it won on the held-out data.
-        use_model = metrics["model_mae"] <= metrics["baseline_mae"]
+        scores[product_id] = {"name": name, **metrics, "validation": validation}
         predictions = (predict_days(train_model(series), series)
                        if use_model else series.iloc[-HORIZON:].to_numpy())
         future = pd.date_range(series.index[-1] + pd.Timedelta(days=1), periods=HORIZON)
