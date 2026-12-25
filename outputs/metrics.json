@@ -1,0 +1,30 @@
+{
+  "P001": {
+    "name": "Rice 5 kg",
+    "model_mae": 5.473,
+    "baseline_mae": 8.286,
+    "model_rmse": 6.745,
+    "test_days": 28
+  },
+  "P002": {
+    "name": "Cooking oil 1 L",
+    "model_mae": 4.39,
+    "baseline_mae": 4.893,
+    "model_rmse": 5.222,
+    "test_days": 28
+  },
+  "P003": {
+    "name": "Detergent 1 kg",
+    "model_mae": 3.708,
+    "baseline_mae": 5.821,
+    "model_rmse": 4.334,
+    "test_days": 28
+  },
+  "P004": {
+    "name": "Tea 250 g",
+    "model_mae": 3.466,
+    "baseline_mae": 4.893,
+    "model_rmse": 4.244,
+    "test_days": 28
+  }
+}
